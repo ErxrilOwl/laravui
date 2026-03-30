@@ -1,0 +1,17 @@
+.input-placeholder {
+    font-size: 0.8rem !important;
+    color: #737373 !important;
+}
+
+.search-input, .menu-option, .single-value {
+    font-size: 0.8rem !important;
+}
+
+.control {
+    border-radius: 0.5rem !important;
+    height: calc(var(--spacing) * 10) !important;
+}
+
+.no-results {
+    font-size: 0.8rem !important;
+}
